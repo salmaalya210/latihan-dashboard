@@ -80,4 +80,3 @@ detail["Bulan"] = detail["Bulan"].str.split("-").str[-1]
 detail.columns = ["Bulan","Produk","Cabang","Unit","Penjualan (Rp)"]
 detail["Penjualan (Rp)"] = (detail["Penjualan (Rp)"].map(format_angka))
 st.dataframe(detail,hide_index=True,width="stretch")
-```[cite: 1, 2, 3, 4, 5, 6, 7]
